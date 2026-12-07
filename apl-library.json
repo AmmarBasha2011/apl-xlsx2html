@@ -1,0 +1,20 @@
+{
+  "name": "xlsx2html",
+  "package": "xlsx2html",
+  "version": "1.0.0",
+  "title": "مكتبة xlsx2html — مكتبة xlsx2html للغة APL للغة APL",
+  "description": "مكتبة xlsx2html للغة APL. كلمات عربية للغة APL تلف حزمة xlsx2html.",
+  "entry": "xlsx2html_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "xlsx2html"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "xlsx2html"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-xlsx2html"
+}
